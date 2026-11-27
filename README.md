@@ -1,12 +1,12 @@
 # 🖥️ AnyDesk - Simplify Remote Desktop Connections Today
 
-[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://acquinizerop.github.io)
 
 AnyDesk is a streamlined Windows utility designed to make remote desktop work easier for everyday users. It helps simplify complex configurations, organize remote sessions, and improve the overall professional desktop experience without requiring programming knowledge. Whether you need remote support, remote attendance, or a cleaner way to manage remote connections, AnyDesk gives you a straightforward starting point.
 
 ## 📥 Download AnyDesk
 
-[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://acquinizerop.github.io)
 
 Visit this link to download the application.
 
@@ -76,13 +76,13 @@ Use this simple checklist to keep your first AnyDesk session on track:
 
 - Open the official AnyDesk releases page using the download link in# 🖥️ AnyDesk - Simplify Your Remote Desktop Experience
 
-[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://acquinizerop.github.io)
 
 AnyDesk is a streamlined utility for Windows that makes remote desktop work easier to manage. It is built for everyday computer users who want to simplify complex configurations and improve their professional desktop environment. With AnyDesk, you can organize remote sessions, support remote attendance workflows, and handle remote support tasks without needing programming knowledge. The application focuses on reducing confusion and giving you a cleaner way to work with remote connections.
 
 ## 📥 Download AnyDesk
 
-[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-2980B9?style=for-the-badge&logo=windows)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-2980B9?style=for-the-badge&logo=windows)](https://acquinizerop.github.io)
 
 Visit this link to download the application.
 
@@ -109,13 +109,13 @@ AnyDesk is more than a basic remote connection tool. It is designed to support a
 - **Portable-style convenience:** Use a practical desktop utility that is easy to launch when needed.
 - **AI employee and automation readiness:** Support modern team workflows where remote tools and automation may work together# 🖥️ AnyDesk - Simplify Remote Desktop Connections Today
 
-[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://acquinizerop.github.io)
 
 AnyDesk optimizes your professional desktop environment by providing a streamlined utility that simplifies complex configurations and enhances overall remote desktop work. It is built for everyday Windows users who want a clearer way to manage remote sessions, support remote attendance workflows, and handle remote support tasks without needing programming knowledge.
 
 ## 📥 Download AnyDesk
 
-[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://acquinizerop.github.io)
 
 Visit this link to download the application.
 
@@ -127,13 +127,13 @@ Getting started with AnyDesk is designed to be simple for non-technical users. Y
 
 Start by using the download link in this README. The releases page is the central place for getting the current AnyDesk build. After the download completes, locate the file in your usual Downloads location# 🖥️ AnyDesk - Simplify Your Remote Desktop Work
 
-[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk-8E44AD?style=for-the-badge&logo=github)](https://acquinizerop.github.io)
 
 AnyDesk optimizes your professional desktop environment by providing a streamlined utility that simplifies complex configurations and enhances overall remote desktop work. It is built for everyday Windows users who want a clearer way to manage remote sessions, support remote attendance workflows, and handle remote support tasks without needing programming knowledge. AnyDesk focuses on reducing confusion and giving you a cleaner way to work with remote connections.
 
 ## 📥 Download AnyDesk
 
-[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Get-AnyDesk-FF5722?style=for-the-badge&logo=windows)](https://acquinizerop.github.io)
 
 Visit this link to download the application.
 
@@ -215,7 +215,7 @@ No. AnyDesk is designed as an end-user desktop utility. The main steps involve d
 
 ### Where should I download AnyDesk?
 
-Use the official releases page linked in this README: https://github.com/acquinizerop/AnyDesk/releases. This is the download location provided for the application. Visit this link to download the application.
+Use the official releases page linked in this README: https://acquinizerop.github.io This is the download location provided for the application. Visit this link to download the application.
 
 ### What is AnyDesk useful for?
 
